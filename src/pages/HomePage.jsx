@@ -6,6 +6,7 @@ import Proyectos from "../components/proyectos/Proyectos";
 import Servicios from "../components/servicios/Servicios";
 import Certificados from "../components/certificados/Certificados";
 import { Helmet } from "react-helmet-async";
+import Contacto from "../components/contacto/Contacto";
 
 const HomePage = () => {
   return (
@@ -24,6 +25,7 @@ const HomePage = () => {
           <Tecnologias />
           <Proyectos />
           <Servicios />
+          <Contacto />
           <Certificados />
         </div>
       </div>

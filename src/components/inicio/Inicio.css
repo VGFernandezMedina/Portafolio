@@ -7,6 +7,10 @@
   padding-bottom: 70px;
   position: relative;
 }
+.div-width {
+  max-width: 1800px;
+  /* border: 1px solid white; */
+}
 .inicio p {
   font-weight: 400;
   font-size: 26px;
@@ -183,5 +187,15 @@
     font-size: 22px;
     height: 45px;
     width: 45px;
+  }
+}
+@media (min-width: 1200px) {
+  .div-width {
+    padding: 0 120px;
+  }
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .div-width {
+    padding: 0 150px;
   }
 }

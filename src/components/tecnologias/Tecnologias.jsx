@@ -59,83 +59,85 @@ const Tecnologias = () => {
 
   return (
     <Container fluid as="section" id="tecnologias" className="py-5">
-      <Separador
-        title="Tecnologías"
-        Icon={RiToolsFill}
-        iconClass="tecnologias-icon"
-      />
-      <p className="parrafo pt-4 pb-5">
-        En mi viaje por el mundo del desarrollo web, he cultivado experiencias y
-        habilidades en una variedad de tecnologías. Mi stack tecnológico
-        incluye:
-      </p>
-      <Container fluid className="g-0">
-        <Row className="align-items-stretch">
-          <Col
-            sm="12"
-            md="6"
-            lg="6"
-            className="col-categoria"
-            data-aos="fade"
-            data-aos-duration="1000"
-          >
-            <Categorias title="Frontend" icons={frontendIcons} />
-          </Col>
-          <Col
-            sm="12"
-            md="6"
-            lg="6"
-            className="col-categoria"
-            data-aos="fade"
-            data-aos-duration="1000"
-          >
-            <Categorias title="Backend" icons={backendIcons} />
-          </Col>
-          <Col
-            sm="12"
-            md="6"
-            lg="6"
-            className="col-categoria"
-            data-aos="fade"
-            data-aos-duration="1000"
-          >
-            <Categorias title="Herramientas" icons={toolsIcons} />
-          </Col>
-          <Col
-            sm="12"
-            md="6"
-            lg="6"
-            className="col-categoria"
-            data-aos="fade"
-            data-aos-duration="1000"
-          >
-            <Categorias
-              title="Servicios e Integraciones"
-              icons={serviciosIntegracionesIcons}
-            />
-          </Col>
-          <Col
-            sm="12"
-            md="6"
-            lg="6"
-            className="col-categoria"
-            data-aos="fade"
-            data-aos-duration="1000"
-          >
-            <Categorias title="Despliegue" icons={despliegueIcons} />
-          </Col>
-          <Col
-            sm="12"
-            md="6"
-            lg="6"
-            className="col-categoria"
-            data-aos="fade"
-            data-aos-duration="1000"
-          >
-            <Categorias title="Aprendiendo" icons={aprendiendoIcons} />
-          </Col>
-        </Row>
-      </Container>
+      <div className="div-width">
+        <Separador
+          title="Tecnologías"
+          Icon={RiToolsFill}
+          iconClass="tecnologias-icon"
+        />
+        <p className="parrafo pt-4 pb-5">
+          En mi viaje por el mundo del desarrollo web, he cultivado experiencias
+          y habilidades en una variedad de tecnologías. Mi stack tecnológico
+          incluye:
+        </p>
+        <Container fluid className="g-0">
+          <Row className="align-items-stretch">
+            <Col
+              sm="12"
+              md="6"
+              lg="6"
+              className="col-categoria"
+              data-aos="fade"
+              data-aos-duration="1000"
+            >
+              <Categorias title="Frontend" icons={frontendIcons} />
+            </Col>
+            <Col
+              sm="12"
+              md="6"
+              lg="6"
+              className="col-categoria"
+              data-aos="fade"
+              data-aos-duration="1000"
+            >
+              <Categorias title="Backend" icons={backendIcons} />
+            </Col>
+            <Col
+              sm="12"
+              md="6"
+              lg="6"
+              className="col-categoria"
+              data-aos="fade"
+              data-aos-duration="1000"
+            >
+              <Categorias title="Herramientas" icons={toolsIcons} />
+            </Col>
+            <Col
+              sm="12"
+              md="6"
+              lg="6"
+              className="col-categoria"
+              data-aos="fade"
+              data-aos-duration="1000"
+            >
+              <Categorias
+                title="Servicios e Integraciones"
+                icons={serviciosIntegracionesIcons}
+              />
+            </Col>
+            <Col
+              sm="12"
+              md="6"
+              lg="6"
+              className="col-categoria"
+              data-aos="fade"
+              data-aos-duration="1000"
+            >
+              <Categorias title="Despliegue" icons={despliegueIcons} />
+            </Col>
+            <Col
+              sm="12"
+              md="6"
+              lg="6"
+              className="col-categoria"
+              data-aos="fade"
+              data-aos-duration="1000"
+            >
+              <Categorias title="Aprendiendo" icons={aprendiendoIcons} />
+            </Col>
+          </Row>
+        </Container>
+      </div>
     </Container>
   );
 };

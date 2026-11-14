@@ -49,6 +49,9 @@
 .certificados-icon::before {
   background-color: var(--color-icon-7);
 }
+.contacto-icon::before {
+  background-color: var(--color-icon-1);
+}
 
 @media (max-width: 575.98px) {
   .titulo h2 {

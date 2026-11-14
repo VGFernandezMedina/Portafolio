@@ -35,6 +35,22 @@
   opacity: 1;
   transform: translateY(0);
 }
+.card-personalizada:hover .etiquetas-tech {
+  opacity: 1;
+  transform: translateY(0);
+}
+.etiquetas-tech {
+  font-weight: 300;
+  position: absolute;
+  z-index: 1;
+  opacity: 0;
+  transition:
+    opacity 0.5s ease,
+    transform 0.5s ease;
+  transform: translateY(10px);
+  top: 200px;
+  left: 10px;
+}
 .card-body {
   padding: 20px 15px;
 }
@@ -54,7 +70,7 @@
   font-size: 14px;
   padding: 3px 0;
   letter-spacing: 0.5px;
-  color: rgba(255, 255, 255, 0.882);
+  color: rgba(255, 255, 255, 0.758);
   display: -webkit-box;
   -webkit-line-clamp: 4;
   -webkit-box-orient: vertical;
@@ -86,23 +102,67 @@
     opacity 0.5s ease,
     transform 0.5s ease;
   transform: translateY(10px);
-  pointer-events: none;
   top: 10px;
   left: 10px;
 }
+.card-buttons {
+  display: flex;
+  justify-content: center;
+  padding-top: 15px;
+}
 .card-buttons .btn {
-  font-size: 12px !important;
-  background-color: var(--color-hover-secundario) !important;
-  transition: background-color 0.5s ease;
-  border: 1px solid #172d5a;
-  border-radius: 15px;
+  font-size: 14px !important;
+  font-weight: 300;
+  width: 100%;
+  gap: 6px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: all 0.3s ease;
+  padding: 8px 0px;
 }
 .card-buttons .btn:hover {
-  background-color: #0f244f !important;
-  border: 1px solid #172d5a;
+  transform: translateY(-2px);
 }
+
+.card-btn-primary {
+  background-color: rgb(0, 96, 180);
+  border-color: rgb(62, 141, 211);
+  color: var(--color-texto-principal);
+}
+.card-btn-primary:hover,
+.card-btn-primary:focus:hover {
+  background-color: rgb(0, 114, 213) !important;
+  border-color: rgb(0, 114, 213) !important;
+  color: white;
+}
+.card-btn-primary:active {
+  background-color: rgb(0, 96, 180) !important;
+  border-color: rgb(62, 141, 211) !important;
+  color: white !important;
+}
+
+.card-btn-secondary {
+  background-color: transparent;
+  border-color: rgb(124, 192, 252);
+  color: rgb(124, 192, 252);
+}
+.card-btn-secondary:hover,
+.card-btn-secondary:focus:hover {
+  background-color: rgba(124, 192, 252, 0.158);
+  border-color: rgb(124, 192, 252) !important;
+  color: rgb(124, 192, 252);
+}
+.card-btn-secondary:active {
+  background-color: transparent !important;
+  border-color: rgb(124, 192, 252) !important;
+  color: rgb(124, 192, 252) !important;
+}
+
 .icon-card {
-  font-size: 18px;
+  font-size: 16px;
 }
 .title-card {
   display: flex;
