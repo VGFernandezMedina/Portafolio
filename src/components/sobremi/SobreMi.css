@@ -3,6 +3,7 @@
   font-weight: 300;
   font-size: 16px;
   color: var(--color-texto-principal);
+  max-width: 900px;
 }
 .img-perfil {
   height: 220px;

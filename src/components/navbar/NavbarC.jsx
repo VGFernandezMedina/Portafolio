@@ -8,6 +8,7 @@ import { AiOutlineClose } from "react-icons/ai";
 import { useEffect, useRef, useState } from "react";
 import logo from "/logo.webp";
 import { Link, NavLink } from "react-router-dom";
+import { CgArrowTopRight } from "react-icons/cg";
 
 const NavbarC = () => {
   const [expanded, setExpanded] = useState(false);
@@ -19,18 +20,14 @@ const NavbarC = () => {
     const handleScroll = () => {
       const currentScrollY = window.scrollY;
 
-      // Siempre mostrar el navbar cuando estamos arriba del todo
       if (currentScrollY <= 0) {
         setShowNavbar(true);
         lastScrollY.current = currentScrollY;
         return;
       }
-      // Bajando
       if (currentScrollY > lastScrollY.current + 10 && currentScrollY > 100) {
         setShowNavbar(false);
-      }
-      // Subiendo
-      else if (currentScrollY < lastScrollY.current - 10) {
+      } else if (currentScrollY < lastScrollY.current - 10) {
         setShowNavbar(true);
       }
       lastScrollY.current = currentScrollY;
@@ -93,22 +90,14 @@ const NavbarC = () => {
             </NavLink>
           </Nav>
           <Nav className="nav-right">
-            <div className="nav-icon-nav">
-              <a
-                href="https://github.com/VGFernandezMedina"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <FaGithub className="icon-nav" />
-              </a>
-              <a
-                href="https://www.linkedin.com/in/vgabriel-fernandezm/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <FaLinkedin className="icon-nav" />
-              </a>
-            </div>
+            <Link
+              to="/#contacto"
+              className="btn-contacto-nav"
+              onClick={() => setExpanded(false)}
+            >
+              Contacto
+              <CgArrowTopRight size={16} />
+            </Link>
           </Nav>
         </Navbar.Collapse>
       </Container>
