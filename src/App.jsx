@@ -16,6 +16,7 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 
 import Preloader from "./components/preloader/Preloader";
+import { Toaster } from "react-hot-toast";
 
 const App = () => {
   const [loading, setLoading] = useState(() => {
@@ -44,6 +45,13 @@ const App = () => {
   return (
     <div className="bg-homepage">
       {loading && <Preloader onComplete={handlePreloaderComplete} />}
+      <Toaster
+        position="top-center"
+        reverseOrder={true}
+        toastOptions={{
+          duration: 5000,
+        }}
+      />
       <Router>
         <NavbarC />
         <ScrollToTop />

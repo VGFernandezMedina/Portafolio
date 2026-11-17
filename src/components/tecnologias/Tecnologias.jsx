@@ -75,7 +75,7 @@ const Tecnologias = () => {
             <Col
               sm="12"
               md="6"
-              lg="6"
+              lg="4"
               className="col-categoria"
               data-aos="fade"
               data-aos-duration="1000"
@@ -85,7 +85,7 @@ const Tecnologias = () => {
             <Col
               sm="12"
               md="6"
-              lg="6"
+              lg="4"
               className="col-categoria"
               data-aos="fade"
               data-aos-duration="1000"
@@ -95,7 +95,7 @@ const Tecnologias = () => {
             <Col
               sm="12"
               md="6"
-              lg="6"
+              lg="4"
               className="col-categoria"
               data-aos="fade"
               data-aos-duration="1000"
@@ -105,7 +105,7 @@ const Tecnologias = () => {
             <Col
               sm="12"
               md="6"
-              lg="6"
+              lg="4"
               className="col-categoria"
               data-aos="fade"
               data-aos-duration="1000"
@@ -118,7 +118,7 @@ const Tecnologias = () => {
             <Col
               sm="12"
               md="6"
-              lg="6"
+              lg="4"
               className="col-categoria"
               data-aos="fade"
               data-aos-duration="1000"
@@ -128,7 +128,7 @@ const Tecnologias = () => {
             <Col
               sm="12"
               md="6"
-              lg="6"
+              lg="4"
               className="col-categoria"
               data-aos="fade"
               data-aos-duration="1000"

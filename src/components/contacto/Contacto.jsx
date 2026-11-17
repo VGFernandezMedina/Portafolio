@@ -1,9 +1,13 @@
 import { useState } from "react";
-import { Container, Row, Col } from "react-bootstrap";
-
-import { FiMail, FiPhone, FiGithub, FiLinkedin, FiSend } from "react-icons/fi";
-
+import { Container, Row, Col, Spinner } from "react-bootstrap";
+import { FiMail, FiGithub, FiLinkedin, FiSend } from "react-icons/fi";
+import { RiContactsBook3Line } from "react-icons/ri";
+import { FaWhatsapp } from "react-icons/fa";
+import { BsArrowUpRight } from "react-icons/bs";
+import emailjs from "@emailjs/browser";
+import toast from "react-hot-toast";
 import "./Contacto.css";
+import Separador from "../separador/Separador";
 
 function Contacto() {
   const [formData, setFormData] = useState({
@@ -13,7 +17,7 @@ function Contacto() {
   });
 
   const [errores, setErrores] = useState({});
-  const [estado, setEstado] = useState("");
+  const [enviando, setEnviando] = useState(false);
 
   function handleChange(e) {
     const { name, value } = e.target;
@@ -27,8 +31,6 @@ function Contacto() {
       ...errores,
       [name]: "",
     });
-
-    setEstado("");
   }
 
   function validarFormulario() {
@@ -57,112 +59,172 @@ function Contacto() {
     return Object.keys(nuevosErrores).length === 0;
   }
 
-  function handleSubmit(e) {
+  async function handleSubmit(e) {
     e.preventDefault();
 
-    if (!validarFormulario()) return;
+    const formularioValido = validarFormulario();
+    if (!formularioValido) {
+      return;
+    }
 
-    console.log("Datos del formulario:", formData);
+    const datosLimpios = {
+      nombre: formData.nombre.trim(),
+      email: formData.email.trim(),
+      mensaje: formData.mensaje.trim(),
+    };
 
-    setEstado("¡Los datos son válidos!");
+    try {
+      setEnviando(true);
+
+      await emailjs.send(
+        import.meta.env.VITE_EMAILJS_SERVICE_ID,
+        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+        {
+          nombre: datosLimpios.nombre,
+          email: datosLimpios.email,
+          mensaje: datosLimpios.mensaje,
+        },
+        {
+          publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY,
+        },
+      );
+
+      toast.success("Mensaje enviado correctamente! Gracias por contactarme.");
+
+      setFormData({
+        nombre: "",
+        email: "",
+        mensaje: "",
+      });
+
+      setErrores({});
+    } catch (error) {
+      console.error("Error al enviar el mensaje:", error);
+
+      toast.error(
+        "No se pudo enviar el mensaje. Intentá nuevamente más tarde.",
+      );
+    } finally {
+      setEnviando(false);
+    }
   }
 
   return (
-    <section className="contacto-section" id="contacto">
+    <section
+      className="contacto-section"
+      id="contacto"
+      aria-labelledby="contacto-titulo"
+    >
       <Container fluid className="div-width">
         <div className="contacto-container">
-          <Row className="g-4 align-items-stretch">
-            {/* COLUMNA IZQUIERDA */}
+          <Row className="g-5 align-items-stretch">
             <Col xs={12} lg={5}>
               <div className="contacto-info">
                 <div className="contacto-info-header">
-                  <span className="contacto-etiqueta">CONTACTO</span>
-
-                  <h3>¡Hablemos!</h3>
+                  <Separador
+                    title="Contacto"
+                    Icon={RiContactsBook3Line}
+                    iconClass="contacto-icon"
+                  />
 
                   <p>
                     Si tenés alguna idea, consejo, proyecto en mente o alguna
-                    propuesta, ¡escribime! Estoy abierto a nuevas oportunidades,
-                    colaboraciones y desafíos.
+                    propuesta, escribime! Estoy abierto a nuevas oportunidades y
+                    colaboraciones.
                   </p>
                 </div>
-
                 <div className="contacto-datos">
                   <a
-                    href="mailto:tu-correo@gmail.com"
+                    href="mailto:gabrielfernandez090997@gmail.com"
                     className="contacto-item"
                   >
                     <span className="contacto-icono">
-                      <FiMail />
+                      <FiMail className="icon" />
                     </span>
-
                     <span>
                       <small>Correo electrónico</small>
-                      <strong>tu-correo@gmail.com</strong>
+                      <strong>
+                        gabrielfernandez090997@gmail.com
+                        <BsArrowUpRight size={12} />
+                      </strong>
                     </span>
                   </a>
 
-                  <a href="tel:+549XXXXXXXXXX" className="contacto-item">
+                  <a
+                    href="https://wa.me/5493816135750"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="contacto-item"
+                  >
                     <span className="contacto-icono">
-                      <FiPhone />
+                      <FaWhatsapp className="icon" />
                     </span>
 
                     <span>
                       <small>Teléfono</small>
-                      <strong>+54 9 XXX XXX XXXX</strong>
+                      <strong>
+                        +54 9 381 613 5750
+                        <BsArrowUpRight size={12} />
+                      </strong>
                     </span>
                   </a>
 
                   <a
-                    href="https://github.com/TU-USUARIO"
+                    href="https://github.com/VGFernandezMedina"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="contacto-item"
                   >
                     <span className="contacto-icono">
-                      <FiGithub />
+                      <FiGithub className="icon" />
                     </span>
 
                     <span>
                       <small>GitHub</small>
-                      <strong>Mi perfil de GitHub</strong>
+                      <strong>
+                        VGFernandezMedina
+                        <BsArrowUpRight size={12} />
+                      </strong>
                     </span>
                   </a>
 
                   <a
-                    href="https://www.linkedin.com/in/TU-USUARIO/"
+                    href="https://www.linkedin.com/in/vgabriel-fernandezm/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="contacto-item"
                   >
                     <span className="contacto-icono">
-                      <FiLinkedin />
+                      <FiLinkedin className="icon" />
                     </span>
 
                     <span>
                       <small>LinkedIn</small>
-                      <strong>Mi perfil de LinkedIn</strong>
+                      <strong>
+                        Victor Gabriel Fernandez Medina
+                        <BsArrowUpRight size={12} />
+                      </strong>
                     </span>
                   </a>
                 </div>
               </div>
             </Col>
 
-            {/* COLUMNA DERECHA */}
             <Col xs={12} lg={7}>
               <div className="contacto-form-container">
                 <form onSubmit={handleSubmit} noValidate>
                   <div className="contacto-campo">
                     <label htmlFor="nombre">Tu nombre</label>
-
                     <input
                       type="text"
                       id="nombre"
                       name="nombre"
-                      placeholder="¿Cómo te llamás?"
+                      placeholder="Cómo te llamás?"
                       value={formData.nombre}
                       onChange={handleChange}
                       className={errores.nombre ? "campo-error" : ""}
+                      aria-invalid={!!errores.nombre}
+                      disabled={enviando}
                     />
 
                     {errores.nombre && (
@@ -181,6 +243,8 @@ function Contacto() {
                       value={formData.email}
                       onChange={handleChange}
                       className={errores.email ? "campo-error" : ""}
+                      aria-invalid={!!errores.email}
+                      disabled={enviando}
                     />
 
                     {errores.email && (
@@ -199,6 +263,8 @@ function Contacto() {
                       value={formData.mensaje}
                       onChange={handleChange}
                       className={errores.mensaje ? "campo-error" : ""}
+                      aria-invalid={!!errores.mensaje}
+                      disabled={enviando}
                     />
 
                     {errores.mensaje && (
@@ -206,15 +272,29 @@ function Contacto() {
                     )}
                   </div>
 
-                  {estado && (
-                    <p className="mensaje-estado" role="status">
-                      {estado}
-                    </p>
-                  )}
-
-                  <button type="submit" className="contacto-submit">
-                    Enviar mensaje
-                    <FiSend />
+                  <button
+                    type="submit"
+                    className="contacto-submit"
+                    disabled={enviando}
+                    aria-busy={enviando}
+                  >
+                    {enviando ? (
+                      <>
+                        <Spinner
+                          as="span"
+                          animation="border"
+                          size="sm"
+                          role="status"
+                          aria-hidden="true"
+                        />
+                        Enviando...
+                      </>
+                    ) : (
+                      <>
+                        Enviar mensaje
+                        <FiSend />
+                      </>
+                    )}
                   </button>
                 </form>
               </div>
