@@ -1,5 +1,7 @@
 .servicios {
   background-color: rgb(0, 22, 48);
+  padding-top: 80px;
+  padding-bottom: 80px;
 }
 .card-servicios {
   position: relative;
@@ -72,9 +74,6 @@
   color: rgba(255, 255, 255, 0.712);
   text-align: center;
   line-height: 1.7;
-}
-
-.servicios-icono {
 }
 
 .publicidad-servicio {

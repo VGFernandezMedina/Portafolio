@@ -10,7 +10,7 @@ import { GoGear } from "react-icons/go";
 
 const Servicios = () => {
   return (
-    <Container fluid as="section" id="servicios" className="py-5 servicios">
+    <Container fluid as="section" id="servicios" className="servicios">
       <div className="div-width">
         <Separador
           title="Servicios"
