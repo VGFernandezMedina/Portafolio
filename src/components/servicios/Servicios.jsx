@@ -4,13 +4,13 @@ import Separador from "../separador/Separador";
 import { GrServices } from "react-icons/gr";
 import { IoIosRocket } from "react-icons/io";
 import { HiOutlineLightningBolt } from "react-icons/hi";
-import { BsTools } from "react-icons/bs";
 import { TbWorld } from "react-icons/tb";
 import { Link } from "react-router-dom";
+import { GoGear } from "react-icons/go";
 
 const Servicios = () => {
   return (
-    <Container fluid as="section" id="servicios" className="py-5">
+    <Container fluid as="section" id="servicios" className="py-5 servicios">
       <div className="div-width">
         <Separador
           title="Servicios"
@@ -33,12 +33,14 @@ const Servicios = () => {
               className="pb-4"
             >
               <Card className="card-servicios">
-                <Card.Body className="p-3">
-                  <TbWorld size={26} className="servicios-icono" />
-                  <Card.Title className="pt-3 titulo-servicios">
+                <Card.Body className="p-4">
+                  <div className="div-servicios">
+                    <TbWorld size={24} className="servicios-icono" />
+                  </div>
+                  <Card.Title className="pt-4 titulo-servicios">
                     Sitios web
                   </Card.Title>
-                  <Card.Text className="descripcion-servicios pt-2">
+                  <Card.Text className="descripcion-servicios pt-1">
                     Diseño y desarrollo de páginas web, responsive y optimizadas
                     para cualquier dispositivo.
                   </Card.Text>
@@ -54,9 +56,11 @@ const Servicios = () => {
               className="pb-4"
             >
               <Card className="card-servicios">
-                <Card.Body className="p-3">
-                  <IoIosRocket size={26} className="servicios-icono" />
-                  <Card.Title className="pt-3">Landing Pages</Card.Title>
+                <Card.Body className="p-4">
+                  <div className="div-servicios">
+                    <IoIosRocket size={24} className="servicios-icono" />
+                  </div>
+                  <Card.Title className="pt-4">Landing Pages</Card.Title>
                   <Card.Text className="descripcion-servicios pt-2">
                     Páginas enfocadas en presentar tu negocio, destacar
                     servicios y facilitar el contacto con clientes.
@@ -73,15 +77,17 @@ const Servicios = () => {
               className="pb-4"
             >
               <Card className="card-servicios">
-                <Card.Body className="p-3">
-                  <HiOutlineLightningBolt
-                    size={26}
-                    className="servicios-icono"
-                  />
-                  <Card.Title className="pt-3">Optimización</Card.Title>
+                <Card.Body className="p-4">
+                  <div className="div-servicios">
+                    <HiOutlineLightningBolt
+                      size={24}
+                      className="servicios-icono"
+                    />
+                  </div>
+                  <Card.Title className="pt-4">Optimización</Card.Title>
                   <Card.Text className="descripcion-servicios pt-2">
                     Mejor rendimiento, velocidad de carga y mejor experiencia
-                    del usuario para ofrecer un sitio rápido y eficiente.
+                    del usuario en todas las paginas.
                   </Card.Text>
                 </Card.Body>
               </Card>
@@ -95,9 +101,11 @@ const Servicios = () => {
               className="pb-4"
             >
               <Card className="card-servicios">
-                <Card.Body className="p-3">
-                  <BsTools size={26} className="servicios-icono" />
-                  <Card.Title className="pt-3">Soporte</Card.Title>
+                <Card.Body className="p-4">
+                  <div className="div-servicios">
+                    <GoGear size={24} className="servicios-icono" />
+                  </div>
+                  <Card.Title className="pt-4">Soporte</Card.Title>
                   <Card.Text className="descripcion-servicios pt-2">
                     Actualización, corrección y mejoras continuas para mantener
                     tu sitio siempre al día.
