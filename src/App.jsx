@@ -17,6 +17,7 @@ import "aos/dist/aos.css";
 
 import Preloader from "./components/preloader/Preloader";
 import { Toaster } from "react-hot-toast";
+import SmoothScroll from "./components/smoothscroll/SmoothScroll";
 
 const App = () => {
   const [loading, setLoading] = useState(() => {
@@ -55,6 +56,7 @@ const App = () => {
       <Router>
         <NavbarC />
         <ScrollToTop />
+        <SmoothScroll />
         <AnalyticsTracker />
         <Routes>
           <Route path="/" element={<HomePage />} />
