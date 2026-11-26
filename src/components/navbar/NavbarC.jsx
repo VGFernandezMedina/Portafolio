@@ -72,6 +72,7 @@ const NavbarC = () => {
               onClick={() => setExpanded(false)}
             >
               Inicio
+              <CgArrowTopRight className="nav-mobile-arrow" />
             </NavLink>
             <NavLink
               className="nav-link"
@@ -79,6 +80,7 @@ const NavbarC = () => {
               onClick={() => setExpanded(false)}
             >
               Proyectos
+              <CgArrowTopRight className="nav-mobile-arrow" />
             </NavLink>
             <NavLink
               className="nav-link"
@@ -86,6 +88,7 @@ const NavbarC = () => {
               onClick={() => setExpanded(false)}
             >
               Servicios
+              <CgArrowTopRight className="nav-mobile-arrow" />
             </NavLink>
           </Nav>
           <Nav className="nav-right">
