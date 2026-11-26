@@ -6,10 +6,10 @@
   height: 90vh;
   padding-bottom: 70px;
   position: relative;
+  background: var(--color-fondo-inicio);
 }
 .div-width {
   max-width: 1800px;
-  /* border: 1px solid white; */
 }
 .inicio p {
   font-weight: 400;

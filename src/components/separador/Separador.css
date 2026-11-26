@@ -35,19 +35,19 @@
   z-index: -1;
 }
 .sobremi-icon::before {
-  background: var(--color-icon-5);
+  background: var(--color-icon-6);
 }
 .tecnologias-icon::before {
-  background: var(--color-icon-2);
+  background: var(--color-icon-6);
 }
 .proyectos-icon::before {
   background: var(--color-icon-6);
 }
 .servicios-icon::before {
-  background-color: var(--color-icon-8);
+  background-color: var(--color-icon-6);
 }
 .certificados-icon::before {
-  background-color: var(--color-icon-7);
+  background-color: var(--color-icon-6);
 }
 .contacto-icon::before {
   background-color: var(--color-icon-6);

@@ -21,7 +21,7 @@ const Proyectos = () => {
   );
 
   return (
-    <Container fluid as="section" id="proyectos" className="py-5">
+    <Container fluid as="section" id="proyectos" className="py-5 proyectos">
       <div className="div-width">
         <Separador
           title="Proyectos"
@@ -45,7 +45,7 @@ const Proyectos = () => {
             </Button>
           </div>
           <Link to="/proyectos" className="btn btn-allproject">
-            <p className="m-0">Ver los proyectos</p>
+            <p className="m-0">Ver proyectos</p>
             <IoArrowForward className="icon-allprojects" />
           </Link>
         </div>
@@ -53,6 +53,7 @@ const Proyectos = () => {
         <hr className="hr-white" />
 
         <Swiper
+          className="swiper-cards"
           modules={[Navigation]}
           navigation={{
             prevEl: ".swiper-prev",

@@ -34,7 +34,7 @@ const Inicio = () => {
           height: "90vh",
           top: 0,
           left: 0,
-          zIndex: -1,
+          zIndex: 0,
         }}
       ></div>
       <div className="div-width">

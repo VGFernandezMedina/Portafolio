@@ -6,7 +6,7 @@ import { LuUserRoundCheck } from "react-icons/lu";
 
 const SobreMi = () => {
   return (
-    <Container fluid as="section" id="sobremi" className="py-5">
+    <Container fluid as="section" id="sobremi" className="py-5 sobremi">
       <div className="div-width">
         <Separador
           title="Sobre mi"

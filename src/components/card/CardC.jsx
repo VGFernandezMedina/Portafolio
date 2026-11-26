@@ -13,7 +13,7 @@ const CardC = ({ project }) => {
 
   return (
     <Card
-      className="card-personalizada mb-3"
+      className="card-personalizada"
       onClick={handleClick}
       style={{ cursor: "pointer" }}
     >

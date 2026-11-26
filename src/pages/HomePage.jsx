@@ -9,6 +9,7 @@ import { Helmet } from "react-helmet-async";
 import Contacto from "../components/contacto/Contacto";
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
+import Carousel from "../components/carousel/Carousel";
 
 const HomePage = () => {
   const location = useLocation();
@@ -38,6 +39,7 @@ const HomePage = () => {
       <div>
         <div className="homepage">
           <Inicio />
+          <Carousel />
           <SobreMi />
           <Tecnologias />
           <Proyectos />
