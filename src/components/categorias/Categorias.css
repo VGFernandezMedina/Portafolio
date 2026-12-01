@@ -56,6 +56,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  transition: transform 0.3s ease;
 }
 .icon-wrapper::before {
   content: "";
@@ -73,10 +74,7 @@
   transform: scale(1.1);
   background-color: var(--hover-color);
 }
-.icon-wrapper img {
-  transition: transform 0.3s ease;
-}
-.icon-wrapper:hover img {
+.icon-wrapper:hover {
   transform: rotate(-10deg) scale(1.1);
 }
 

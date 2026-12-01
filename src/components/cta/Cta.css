@@ -35,7 +35,7 @@
 .btn-servicios:hover {
   background-color: #f97416f2;
   color: white;
-  transform: translateY(-3px);
+  transform: translateY(-2px);
   box-shadow: 0 5px 15px #f974167c;
 }
 .btn-servicios:active {

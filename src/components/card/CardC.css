@@ -4,8 +4,6 @@
   height: auto;
   border-radius: 10px;
   color: var(--color-texto-principal);
-  /* background: var(--color-fondo-gradiante);
-  border: var(--color-border); */
   background-color: rgb(0, 17, 29);
   border: 1px solid #26c5da30;
   box-shadow: var(--color-sombra);

@@ -12,14 +12,17 @@
   max-width: 1800px;
 }
 .inicio p {
+  font-family: "Outfit", sans-serif;
   font-weight: 400;
   font-size: 26px;
   color: #e0f7fa;
 }
 .inicio h1 {
+  font-family: "Outfit", sans-serif;
   font-weight: 600;
-  font-size: 50px;
+  font-size: 55px;
   font-weight: bold;
+
   color: var(--color-hover);
   display: flex;
   justify-content: center;

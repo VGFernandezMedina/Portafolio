@@ -234,7 +234,7 @@ const ServicesPage = () => {
               </div>
               <div className="planes-section">
                 <Row className="g-4">
-                  {plans.map((plan, index) => (
+                  {plans.map((plan) => (
                     <Col
                       md={6}
                       lg={4}
