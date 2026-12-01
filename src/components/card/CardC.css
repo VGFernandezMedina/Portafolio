@@ -16,6 +16,7 @@
 }
 .card-personalizada:hover {
   box-shadow: 0px 2px 20px rgba(255, 255, 255, 0.155);
+  border: 1px solid #269bda74;
 }
 .card-personalizada:hover .card-titulo {
   color: var(--color-hover);

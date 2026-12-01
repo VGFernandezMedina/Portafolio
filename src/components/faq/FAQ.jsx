@@ -1,5 +1,6 @@
 import Accordion from "react-bootstrap/Accordion";
 import "./FAQ.css";
+import { Container } from "react-bootstrap";
 
 const questions = [
   {
@@ -36,28 +37,30 @@ const questions = [
 
 const FAQ = () => {
   return (
-    <section className="faq-section">
-      <div className="faq-header">
-        <h2>Preguntas frecuentes</h2>
+    <Container fluid as="section" className="faq-section">
+      <div className="div-width">
+        <div className="faq-header">
+          <h2>Preguntas frecuentes</h2>
 
-        <p>
-          Algunas respuestas a las dudas más comunes antes de comenzar un
-          proyecto.
-        </p>
+          <p>
+            Algunas respuestas a las dudas más comunes antes de comenzar un
+            proyecto.
+          </p>
+        </div>
+
+        <Accordion className="faq-accordion">
+          {questions.map((item, index) => (
+            <Accordion.Item eventKey={String(index)} key={item.question}>
+              <Accordion.Header>
+                <span>{item.question}</span>
+              </Accordion.Header>
+
+              <Accordion.Body>{item.answer}</Accordion.Body>
+            </Accordion.Item>
+          ))}
+        </Accordion>
       </div>
-
-      <Accordion className="faq-accordion">
-        {questions.map((item, index) => (
-          <Accordion.Item eventKey={String(index)} key={item.question}>
-            <Accordion.Header>
-              <span>{item.question}</span>
-            </Accordion.Header>
-
-            <Accordion.Body>{item.answer}</Accordion.Body>
-          </Accordion.Item>
-        ))}
-      </Accordion>
-    </section>
+    </Container>
   );
 };
 

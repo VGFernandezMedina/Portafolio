@@ -75,59 +75,6 @@
   line-height: 1.7;
 }
 
-.publicidad-servicio {
-  text-align: center;
-  font-family: "Poppins", sans-serif;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  height: 30vh;
-  margin-top: 50px;
-
-  h2 {
-    font-weight: 500;
-    font-size: 30px;
-    color: white;
-  }
-  p {
-    color: rgba(255, 255, 255, 0.773);
-    padding-top: 10px;
-  }
-}
-.btn-servicios {
-  background-color: rgb(0, 96, 180);
-  color: white;
-  border-radius: 20px;
-  width: 400px;
-  display: inline-block;
-  font-family: "Poppins", sans-serif;
-  font-weight: 300;
-  font-size: 16px;
-  transition:
-    transform 0.3s ease,
-    background-color 0.3s ease,
-    box-shadow 0.3s ease;
-}
-.btn-servicios:hover {
-  background-color: rgb(0, 120, 220);
-  color: white;
-  transform: translateY(-3px);
-  box-shadow: 0 5px 15px rgba(0, 150, 255, 0.25);
-}
-.btn-servicios:active {
-  background-color: rgb(0, 96, 180) !important;
-  box-shadow: none !important;
-  color: white !important;
-  border-color: rgb(0, 96, 180) !important;
-}
-.btn-servicios:focus-visible {
-  outline: 2px solid var(--color-hover);
-  outline-offset: 3px;
-  color: white;
-  background-color: rgb(0, 96, 180);
-}
-
 @media (max-width: 576px) {
   .descripcion-servicios {
     font-size: 12px;
@@ -136,19 +83,5 @@
   .card-title {
     font-size: 16px;
     font-weight: 400;
-  }
-  .publicidad-servicio {
-    height: 20vh;
-    margin-top: 40px;
-    font-size: 12px;
-    h2 {
-      font-weight: 500;
-      font-size: 30px;
-      font-size: 24px;
-    }
-  }
-  .btn-servicios {
-    width: 220px;
-    font-size: 12px;
   }
 }

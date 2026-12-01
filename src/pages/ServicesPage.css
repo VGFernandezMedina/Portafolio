@@ -1,3 +1,25 @@
+.fondo-abstracto {
+  position: absolute;
+  top: 0;
+  z-index: -2;
+
+  width: 100%;
+  height: 100%;
+
+  background-color: #0a0a0a;
+
+  background-image: radial-gradient(
+    ellipse 80% 80% at 50% -20%,
+    rgba(120, 119, 198, 0.3),
+    rgba(255, 255, 255, 0)
+  );
+}
+
+.services-page {
+  padding: 0;
+  margin: 0;
+}
+
 .planes-section {
   margin-top: 50px;
   padding-bottom: 80px;
@@ -19,7 +41,7 @@
 .plan-card:hover {
   transform: translateY(-6px);
   background-color: rgb(1, 39, 66);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  box-shadow: 0px 2px 20px rgba(255, 255, 255, 0.155);
 }
 
 .plan-header {
@@ -75,23 +97,23 @@
 .plan-list {
   list-style: none;
   padding: 0;
-  margin: 5px 0 5px;
+  margin: 5px 0;
 }
 .plan-list li {
-  position: relative;
-  padding-left: 18px;
-  margin-bottom: 5px;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 7px;
   color: rgba(255, 255, 255, 0.78);
   font-family: "Poppins", sans-serif;
   font-size: 13px;
   font-weight: 300;
 }
-.plan-list li::before {
-  content: "✓";
-  position: absolute;
-  left: 0;
+.plan-check {
+  flex-shrink: 0;
+  margin-top: 2px;
+  font-size: 16px;
   color: var(--color-hover);
-  font-weight: 500;
 }
 
 .plan-info {
@@ -125,14 +147,12 @@
   transition:
     background-color 0.3s ease,
     border-color 0.3s ease,
-    color 0.3s ease,
-    transform 0.3s ease;
+    color 0.3s ease;
 }
 .plan-details-button:hover {
   border-color: var(--color-hover);
   background-color: rgba(255, 255, 255, 0.03);
   color: var(--color-hover);
-  transform: translateY(-2px);
 }
 .plan-details-button:focus,
 .plan-details-button:active,
@@ -156,14 +176,12 @@
   font-size: 13px;
   font-weight: 400;
   transition:
-    transform 0.3s ease,
     background-color 0.3s ease,
     box-shadow 0.3s ease;
 }
 .plan-button:hover {
   background-color: rgb(0, 120, 220);
   color: white;
-  transform: translateY(-2px);
   box-shadow: 0 5px 15px rgba(0, 150, 255, 0.2);
 }
 
@@ -228,12 +246,16 @@
     font-size: 12px;
   }
   .plan-list {
-    margin: 5px 0 5px;
+    margin: 5px 0;
   }
   .plan-list li {
-    padding-left: 15px;
-    margin-bottom: 3px;
+    gap: 6px;
+    margin-bottom: 5px;
     font-size: 12px;
+  }
+  .plan-check {
+    font-size: 14px;
+    margin-top: 1px;
   }
   .plan-details-button {
     margin-top: 10px;

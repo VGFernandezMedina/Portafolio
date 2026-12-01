@@ -5,7 +5,6 @@ import { GrServices } from "react-icons/gr";
 import { IoIosRocket } from "react-icons/io";
 import { HiOutlineLightningBolt } from "react-icons/hi";
 import { TbWorld } from "react-icons/tb";
-import { Link } from "react-router-dom";
 import { GoGear } from "react-icons/go";
 
 const Servicios = () => {
@@ -114,16 +113,6 @@ const Servicios = () => {
               </Card>
             </Col>
           </Row>
-          <article className="publicidad-servicio" data-aos="fade">
-            <h2>¿Buscás una página web para tu negocio?</h2>
-            <p className="pb-2">
-              Conocé los planes disponibles, los servicios adicionales y cómo
-              trabajo en cada proyecto.
-            </p>
-            <Link to="/servicios" className="btn btn-servicios">
-              <span className="m-0">Ver planes y servicios</span>
-            </Link>
-          </article>
         </Container>
       </div>
     </Container>

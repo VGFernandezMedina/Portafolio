@@ -1,5 +1,4 @@
 .category-box {
-  background: var(--color-fondo-gradiante);
   box-shadow: var(--color-sombra);
   border: var(--color-border);
   flex-direction: column;
@@ -66,11 +65,19 @@
   border-radius: 50%;
   filter: blur(20px);
   z-index: 1;
-  transition: all 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease;
 }
 .icon-wrapper:hover::before {
   transform: scale(1.1);
   background-color: var(--hover-color);
+}
+.icon-wrapper img {
+  transition: transform 0.3s ease;
+}
+.icon-wrapper:hover img {
+  transform: rotate(-10deg) scale(1.1);
 }
 
 .category-box::before {
@@ -93,7 +100,7 @@
   content: "";
   position: absolute;
   inset: 1px;
-  background: var(--color-fondo-gradiante);
+  background-color: rgb(0, 17, 29);
   border-radius: 10px;
   z-index: -1;
 }

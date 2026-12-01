@@ -10,6 +10,7 @@ import Contacto from "../components/contacto/Contacto";
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import Carousel from "../components/carousel/Carousel";
+import Cta from "../components/cta/Cta";
 
 const HomePage = () => {
   const location = useLocation();
@@ -44,8 +45,9 @@ const HomePage = () => {
           <Tecnologias />
           <Proyectos />
           <Servicios />
-          <Contacto />
+          <Cta />
           <Certificados />
+          <Contacto />
         </div>
       </div>
     </>
