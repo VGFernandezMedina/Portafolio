@@ -21,7 +21,7 @@ const PlanModal = ({ show, onHide, plan }) => {
         </div>
       </Modal.Header>
 
-      <Modal.Body>
+      <Modal.Body data-lenis-prevent>
         <p className="modal-plan-description">{plan.description}</p>
         <h5 className="modal-section-title">¿Qué incluye?</h5>
         <div className="modal-features">

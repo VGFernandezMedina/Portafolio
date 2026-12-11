@@ -1,104 +1,130 @@
+.certificados {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
 .col-certificados {
   padding-bottom: 40px;
 }
 .card-certificado {
   width: 100%;
-  aspect-ratio: 12 / 10;
-  perspective: 1000px;
+  height: 240px;
   cursor: pointer;
-  will-change: transform;
 }
-.card-certificado-inner {
+
+.div-certificado {
   width: 100%;
   height: 100%;
-  position: relative;
-
-  transition: transform 0.8s;
-  transform-style: preserve-3d;
-}
-.div-certificado {
-  color: white;
   font-family: "Poppins", sans-serif;
   font-size: 14px;
   font-weight: 300;
+
   display: flex;
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  background: var(--color-fondo-gradiante);
-  border-radius: 10px;
+
+  background-color: rgb(0, 34, 59);
   border: 1px solid #005a66;
-  padding: 10px;
-}
-
-.card-front,
-.card-back {
-  width: 100%;
-  height: 100%;
-  position: absolute;
   border-radius: 10px;
+  color: white;
+  padding: 20px;
+  position: relative;
   overflow: hidden;
-
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
+  transition: box-shadow 0.3s ease;
+}
+.div-certificado:hover {
+  box-shadow: 0px 2px 20px rgba(255, 255, 255, 0.155);
+}
+.div-certificado::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: rgba(255, 234, 0, 0.868);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+.div-certificado:hover .div-icon-certificado {
+  transform: rotate(-10deg) scale(1.1);
+  background-color: rgba(255, 234, 0, 0.615);
 }
 
+.div-certificado:hover::before {
+  transform: scaleX(1);
+}
+
+.div-icon-certificado {
+  border: 1px solid rgba(255, 234, 0, 0.467);
+  background-color: rgba(255, 234, 0, 0.351);
+  padding: 10px;
+  border-radius: 12px;
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease;
+  will-change: transform;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 .icon-check-certificado {
-  color: rgba(255, 234, 0, 0.868);
   font-size: 24px;
 }
+
 .title-certificado {
-  font-size: 16px;
+  font-size: 20px;
   font-weight: 400;
   text-align: center;
+  padding-top: 20px;
 }
-.icon-certificado {
-  color: rgba(255, 234, 0, 0.868);
-}
-.fecha-certificado {
-  color: rgba(255, 255, 255, 0.83);
+
+.descripcion-certificado {
+  font-family: "Poppins", sans-serif;
   font-size: 13px;
   font-weight: 300;
-}
-
-.card-back {
-  transform: rotateY(180deg);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: white;
-}
-
-.img-certificado-back {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-
-.card-certificado:hover .card-certificado-inner {
-  transform: rotateY(180deg);
+  color: rgba(255, 255, 255, 0.712);
+  text-align: center;
+  padding-top: 10px;
+  line-height: 1.7;
 }
 
 @media (max-width: 991px) {
-  .certificados-img {
-    transition: none;
-  }
-  .certificados-img:hover {
-    transform: none;
-  }
-
   .icon-check-certificado {
-    font-size: 16px;
+    font-size: 20px;
   }
   .title-certificado {
-    font-size: 10px;
+    font-size: 14px;
     text-align: center;
   }
-  .icon-certificado {
-    color: var(--color-hover);
-    font-size: 10px;
+  .descripcion-certificado {
+    font-size: 12px;
   }
-  .fecha-certificado {
-    font-size: 8px;
+}
+
+@media (max-width: 576px) {
+  .card-certificado {
+    height: auto;
+  }
+  .div-certificado {
+    height: 100%;
+    min-height: 260px;
+    padding: 15px 10px;
+  }
+  .icon-check-certificado {
+    font-size: 20px;
+  }
+  .title-certificado {
+    font-size: 13px;
+    line-height: 1.4;
+    padding-top: 15px;
+  }
+  .descripcion-certificado {
+    font-size: 11px;
+    line-height: 1.5;
+    padding-top: 8px;
+    margin-bottom: 0;
   }
 }
