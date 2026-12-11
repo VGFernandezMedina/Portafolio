@@ -55,9 +55,9 @@ const Certificados = () => {
                     <div className="div-icon-certificado">
                       <PiCertificate className="icon-check-certificado" />
                     </div>
-                    <p className="m-0 title-certificado">
+                    <h2 className="m-0 title-certificado">
                       Creación y Diseño de páginas web
-                    </p>
+                    </h2>
                     <p className="descripcion-certificado">
                       Desarrollo de sitios web utilizando HTML y CSS, con
                       diseños adaptables y funcionales.
@@ -84,9 +84,9 @@ const Certificados = () => {
                     <div className="div-icon-certificado">
                       <PiCertificate className="icon-check-certificado" />
                     </div>
-                    <p className="m-0 title-certificado">
+                    <h2 className="m-0 title-certificado">
                       Desarrollo web con React
-                    </p>
+                    </h2>
                     <p className="descripcion-certificado">
                       Creación de interfaces dinámicas y reutilizables mediante
                       React y sus principales herramientas.
@@ -113,9 +113,9 @@ const Certificados = () => {
                     <div className="div-icon-certificado">
                       <PiCertificate className="icon-check-certificado" />
                     </div>
-                    <p className="m-0 title-certificado">
+                    <h2 className="m-0 title-certificado">
                       Integración de base de datos
-                    </p>
+                    </h2>
                     <p className="descripcion-certificado">
                       Conexión y gestión de bases de datos mediante operaciones
                       CRUD.
@@ -142,9 +142,9 @@ const Certificados = () => {
                     <div className="div-icon-certificado">
                       <PiCertificate className="icon-check-certificado" />
                     </div>
-                    <p className="m-0 title-certificado">
+                    <h2 className="m-0 title-certificado">
                       Desarrollador Fullstack
-                    </p>
+                    </h2>
                     <p className="descripcion-certificado">
                       Desarrollo integral de aplicaciones web, desde el frontend
                       hasta el backend.
@@ -171,7 +171,9 @@ const Certificados = () => {
                     <div className="div-icon-certificado">
                       <PiCertificate className="icon-check-certificado" />
                     </div>
-                    <p className="m-0 title-certificado">Diseño UI con Figma</p>
+                    <h2 className="m-0 title-certificado">
+                      Diseño UI con Figma
+                    </h2>
                     <p className="descripcion-certificado">
                       Diseño de interfaces y prototipos enfocados en la
                       experiencia del usuario.
@@ -198,9 +200,9 @@ const Certificados = () => {
                     <div className="div-icon-certificado">
                       <PiCertificate className="icon-check-certificado" />
                     </div>
-                    <p className="m-0 title-certificado">
+                    <h2 className="m-0 title-certificado">
                       Especialización en TypeScript
-                    </p>
+                    </h2>
                     <p className="descripcion-certificado">
                       Desarrollo con tipado estático para crear aplicaciones más
                       robustas y mantenibles.
@@ -227,9 +229,9 @@ const Certificados = () => {
                     <div className="div-icon-certificado">
                       <PiCertificate className="icon-check-certificado" />
                     </div>
-                    <p className="m-0 title-certificado">
+                    <h2 className="m-0 title-certificado">
                       Logica de programación
-                    </p>
+                    </h2>
                     <p className="descripcion-certificado">
                       Resolución de problemas mediante algoritmos, funciones y
                       estructuras de control.

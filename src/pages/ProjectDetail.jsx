@@ -36,7 +36,9 @@ const ProjectDetail = () => {
     : "Detalle de Proyecto | Gabriel Fernández";
 
   return (
-    <>
+    <Container fluid className="m-0 p-0">
+      <div className="fondo-abstracto"></div>
+
       <Helmet>
         <title>{titleText}</title>
 
@@ -80,7 +82,7 @@ const ProjectDetail = () => {
                   <p className="my-0 info-project">Aplicación web</p>
                 </div>
               </div>
-              <Carousel className="carousel-detail-page" controls={false}>
+              <Carousel className="carousel-detail-page p-0" controls={false}>
                 <Carousel.Item interval={1000}>
                   <img
                     src={proyecto.img}
@@ -268,7 +270,7 @@ const ProjectDetail = () => {
           </Col>
         </Row>
       </Container>
-    </>
+    </Container>
   );
 };
 

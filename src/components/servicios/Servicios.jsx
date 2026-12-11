@@ -59,7 +59,9 @@ const Servicios = () => {
                   <div className="div-servicios">
                     <IoIosRocket size={24} className="servicios-icono" />
                   </div>
-                  <Card.Title className="pt-4">Landing Pages</Card.Title>
+                  <Card.Title className="pt-4 titulo-servicios">
+                    Landing Pages
+                  </Card.Title>
                   <Card.Text className="descripcion-servicios pt-2">
                     Páginas enfocadas en presentar tu negocio, destacar
                     servicios y facilitar el contacto con clientes.
@@ -83,7 +85,9 @@ const Servicios = () => {
                       className="servicios-icono"
                     />
                   </div>
-                  <Card.Title className="pt-4">Optimización</Card.Title>
+                  <Card.Title className="pt-4 titulo-servicios">
+                    Optimización
+                  </Card.Title>
                   <Card.Text className="descripcion-servicios pt-2">
                     Mejor rendimiento, velocidad de carga y mejor experiencia
                     del usuario en todas las paginas.
@@ -104,7 +108,9 @@ const Servicios = () => {
                   <div className="div-servicios">
                     <GoGear size={24} className="servicios-icono" />
                   </div>
-                  <Card.Title className="pt-4">Soporte</Card.Title>
+                  <Card.Title className="pt-4 titulo-servicios">
+                    Soporte
+                  </Card.Title>
                   <Card.Text className="descripcion-servicios pt-2">
                     Actualización, corrección y mejoras continuas para mantener
                     tu sitio siempre al día.

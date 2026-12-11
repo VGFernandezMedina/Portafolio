@@ -63,12 +63,11 @@ const SobreMi = () => {
             >
               <p className="parrafo">
                 Buenas!! 🙋‍♂️ Soy{" "}
-                <span className="texto-naranja">Víctor Gabriel</span>, me formé
-                como desarrollador en 2025 en RollingCode School, donde obtuve
-                mi certificación como
+                <span className="texto-naranja">Víctor Gabriel</span>,
+                desarrollador certificado en 2025 en Rolling Code School como
                 <span className="texto-naranja"> Desarrollador Fullstack</span>.
-                Durante mi formación participé en proyectos grupales aplicando
-                la metodología
+                Durante mi formación participé en proyectos grupales e
+                individuales aplicando la metodología
                 <span className="texto-naranja"> SCRUM</span> y trabajando con
                 el stack
                 <span className="texto-naranja"> MERN.</span>

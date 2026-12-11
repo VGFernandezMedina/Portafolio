@@ -236,6 +236,14 @@
   .contacto-section {
     padding: 50px 0;
   }
+  .contacto-icono {
+    font-size: 1.1rem;
+    height: 35px;
+    min-width: 35px;
+  }
+  .contacto-item strong {
+    font-size: 0.7rem;
+  }
   .contacto-container {
     padding: 0px;
   }

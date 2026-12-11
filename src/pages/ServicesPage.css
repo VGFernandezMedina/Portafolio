@@ -7,7 +7,6 @@
   height: 100%;
 
   background-color: #0a0a0a;
-
   background-image: radial-gradient(
     ellipse 80% 80% at 50% -20%,
     rgba(120, 119, 198, 0.3),
@@ -29,8 +28,8 @@
   height: 100%;
   display: flex;
   flex-direction: column;
-  background-color: rgb(0, 34, 59);
-  border: 1px solid rgb(6, 70, 116);
+  background-color: rgba(0, 34, 59, 0.429);
+  border: 1px solid rgba(255, 255, 255, 0.592);
   border-radius: 14px;
   box-shadow: var(--color-sombra);
   transition:
@@ -186,7 +185,8 @@
 }
 
 .plan-card-featured {
-  border: 1px solid var(--color-hover);
+  border: 2px solid var(--color-hover);
+  background-color: rgba(0, 34, 59, 0.736);
   box-shadow:
     0 0 0 1px rgba(0, 180, 255, 0.08),
     var(--color-sombra);
