@@ -6,16 +6,23 @@
   height: 90vh;
   padding-bottom: 70px;
   position: relative;
+  background: var(--color-fondo-inicio);
+}
+.div-width {
+  max-width: 1800px;
 }
 .inicio p {
+  font-family: "Outfit", sans-serif;
   font-weight: 400;
   font-size: 26px;
   color: #e0f7fa;
 }
 .inicio h1 {
+  font-family: "Outfit", sans-serif;
   font-weight: 600;
-  font-size: 50px;
+  font-size: 55px;
   font-weight: bold;
+
   color: var(--color-hover);
   display: flex;
   justify-content: center;
@@ -183,5 +190,15 @@
     font-size: 22px;
     height: 45px;
     width: 45px;
+  }
+}
+@media (min-width: 1200px) {
+  .div-width {
+    padding: 0 120px;
+  }
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .div-width {
+    padding: 0 150px;
   }
 }

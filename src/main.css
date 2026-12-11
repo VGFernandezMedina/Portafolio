@@ -1,4 +1,19 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap");
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Outfit", sans-serif;
+}
+
+p,
+span,
+li {
+  font-family: "Poppins", sans-serif;
+}
 
 /* Tema claro */
 /* [data-theme="light"] {
@@ -21,7 +36,8 @@
 
 /* Tema oscuro */
 :root {
-  --color-fondo-homepage: linear-gradient(to right, #03081e 20%, #0a3a50 100%);
+  --color-fondo-homepage: rgb(0, 22, 48);
+  --color-fondo-inicio: linear-gradient(to right, #03081e 20%, #0a3a50 100%);
   --color-fondo-navbar: rgba(0, 0, 0, 0.5);
   --color-fondo-gradiante: linear-gradient(
     315deg,
@@ -47,7 +63,8 @@
 }
 
 /* .fuente {
-  font-family: "Poppins", sans-serif;
+  font-family: "Outfit", sans-serif; TITULO
+  font-family: "Poppins", sans-serif; TEXTO
   font-weight: 100;
   font-style: normal;
 } */

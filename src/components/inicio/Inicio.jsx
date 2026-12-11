@@ -9,11 +9,35 @@ import {
 import { MdOutlineMail } from "react-icons/md";
 import Curriculum from "/Fernandez Medina Desarrollador Fullstack CV.pdf";
 import ScrollIndicator from "../scrollIndicator/ScrollIndicator";
+import { useEffect } from "react";
 
 const Inicio = () => {
+  useEffect(() => {
+    const script = document.createElement("script");
+    script.src = "https://cdn.jsdelivr.net/npm/particles.js";
+    script.onload = () => {
+      window.particlesJS.load("particles-js", "/particles.json");
+    };
+    document.body.appendChild(script);
+    return () => {
+      document.body.removeChild(script);
+    };
+  }, []);
+
   return (
     <Container fluid as="section" id="inicio" className="inicio text-center">
-      <div className="position-relative">
+      <div
+        id="particles-js"
+        style={{
+          position: "absolute",
+          width: "100%",
+          height: "90vh",
+          top: 0,
+          left: 0,
+          zIndex: 0,
+        }}
+      ></div>
+      <div className="div-width">
         <p className="pb-2 pt-5" data-aos="fade-up" data-aos-duration="1000">
           Hola! Un gusto conocerte 👋 soy
         </p>

@@ -1,3 +1,8 @@
+.proyectos {
+  padding-top: 80px;
+  padding-bottom: 80px;
+  min-height: 100vh;
+}
 .btn-project {
   padding: 4px;
   background-color: transparent;
@@ -20,6 +25,10 @@
   box-shadow: none;
   opacity: 0.5;
   color: white;
+}
+
+.swiper-cards {
+  padding: 15px !important;
 }
 
 .btn-allproject {
@@ -69,5 +78,8 @@
   }
   .icon-project {
     font-size: 24px;
+  }
+  .swiper-cards {
+    padding: 0 !important;
   }
 }
