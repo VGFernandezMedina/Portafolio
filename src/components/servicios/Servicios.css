@@ -36,6 +36,7 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  padding: 24px;
 }
 .card-servicios:hover {
   box-shadow: 0px 2px 20px rgba(255, 255, 255, 0.155);
@@ -83,5 +84,8 @@
   .card-title {
     font-size: 16px;
     font-weight: 400;
+  }
+  .card-servicios .card-body {
+    padding: 10px;
   }
 }

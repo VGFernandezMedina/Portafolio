@@ -24,6 +24,7 @@ const Servicios = () => {
         <Container fluid className="g-0">
           <Row className="align-items-stretch py-4">
             <Col
+              xs="6"
               sm="6"
               md="6"
               lg="3"
@@ -32,7 +33,7 @@ const Servicios = () => {
               className="pb-4"
             >
               <Card className="card-servicios">
-                <Card.Body className="p-4">
+                <Card.Body>
                   <div className="div-servicios">
                     <TbWorld size={24} className="servicios-icono" />
                   </div>
@@ -47,6 +48,7 @@ const Servicios = () => {
               </Card>
             </Col>
             <Col
+              xs="6"
               sm="6"
               md="6"
               lg="3"
@@ -55,7 +57,7 @@ const Servicios = () => {
               className="pb-4"
             >
               <Card className="card-servicios">
-                <Card.Body className="p-4">
+                <Card.Body>
                   <div className="div-servicios">
                     <IoIosRocket size={24} className="servicios-icono" />
                   </div>
@@ -70,6 +72,7 @@ const Servicios = () => {
               </Card>
             </Col>
             <Col
+              xs="6"
               sm="6"
               md="6"
               lg="3"
@@ -78,7 +81,7 @@ const Servicios = () => {
               className="pb-4"
             >
               <Card className="card-servicios">
-                <Card.Body className="p-4">
+                <Card.Body>
                   <div className="div-servicios">
                     <HiOutlineLightningBolt
                       size={24}
@@ -96,6 +99,7 @@ const Servicios = () => {
               </Card>
             </Col>
             <Col
+              xs="6"
               sm="6"
               md="6"
               lg="3"
@@ -104,7 +108,7 @@ const Servicios = () => {
               className="pb-4"
             >
               <Card className="card-servicios">
-                <Card.Body className="p-4">
+                <Card.Body>
                   <div className="div-servicios">
                     <GoGear size={24} className="servicios-icono" />
                   </div>

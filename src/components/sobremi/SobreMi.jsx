@@ -23,7 +23,7 @@ const SobreMi = () => {
               sm={{ span: 12, order: 1 }}
               md={{ span: 4, order: 2 }}
               lg={{ span: 4, order: 2 }}
-              className="d-flex align-items-center flex-column"
+              className="col-img-sobremi"
             >
               <div className="perfil-marco">
                 <Image
