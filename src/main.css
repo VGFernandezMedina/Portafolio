@@ -15,7 +15,6 @@ li {
   font-family: "Poppins", sans-serif;
 }
 
-/* Tema claro */
 /* [data-theme="light"] {
   --color-fondo-homepage: #bcc4e8;
   --color-fondo-navbar: rgba(255, 255, 255, 0.5);
@@ -34,7 +33,6 @@ li {
   --color-hover-secundario: #d1d5fb;
 } */
 
-/* Tema oscuro */
 :root {
   --color-fondo-homepage: rgb(0, 22, 48);
   --color-fondo-inicio: linear-gradient(to right, #03081e 20%, #0a3a50 100%);

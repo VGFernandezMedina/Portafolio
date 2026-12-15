@@ -152,20 +152,20 @@
   }
   .inicio h1 {
     font-weight: 500;
-    font-size: 30px;
+    font-size: 35px;
   }
   .inicio span {
     font-weight: 300;
-    font-size: 13px;
+    font-size: 14px;
   }
   .punto {
     width: 8px;
     height: 8px;
   }
   .iconos-sociales a {
-    font-size: 18px;
-    height: 35px;
-    width: 35px;
+    font-size: 20px;
+    height: 45px;
+    width: 45px;
   }
 }
 
