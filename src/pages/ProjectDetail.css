@@ -109,16 +109,16 @@
   z-index: -1;
 }
 .project-icon::before {
-  background: var(--color-icon-1);
+  background: var(--color-icon-6);
 }
 .challenge-icon::before {
-  background: var(--color-icon-2);
+  background: var(--color-icon-6);
 }
 .solution-icon::before {
-  background: var(--color-icon-3);
+  background: var(--color-icon-6);
 }
 .highlight-icon::before {
-  background: var(--color-icon-4);
+  background: var(--color-icon-6);
 }
 
 .highlights-list {
